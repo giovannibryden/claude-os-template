@@ -32,6 +32,7 @@ chmod +x SETUP.sh
 - **For decisions:** Claude synthesizes context from across all your documents
 - **For communication:** Claude drafts in your voice using your writing style guide
 - **For demo coaching:** Claude pulls a demo from Gong, scores it against a four-criterion scorecard, and writes coaching feedback plus Gong annotations. Standalone skill in `skills/demo-coaching/` (see its README to install)
+- **For annual planning:** Claude reads the company strategy, roadmap, last year's vision and your leads' 1:1s, grills you round by round on the operating model and the theme, then writes the vision doc, leader template and journey slices. Standalone skill in `skills/vision-setting/` (see its README to install)
 
 ## The Workflow System
 
